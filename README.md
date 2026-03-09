@@ -2,8 +2,6 @@
 
 A production-quality slot game client built from scratch with **PixiJS 7**, **TypeScript**, and **GSAP**, demonstrating mastery of real-time game rendering, complex state management, and industry-standard slot mechanics.
 
-> **Quick Start:** Open `dist/index.html` in any modern browser to play immediately — no build tools required.
-
 ---
 
 ## Table of Contents
